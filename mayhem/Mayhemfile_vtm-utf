@@ -1,0 +1,9 @@
+project: savantenvs/vtm
+target: vtm-utf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtm-utf/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/fuzz_utf
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,4 @@
+plain text
+[1;31mred bold[0m [38;2;10;20;30mtruecolor[m
+]0;title[2J[H[10;5Hpos
+[4munder[24m 😀 é 中文

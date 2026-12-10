@@ -1,0 +1,8 @@
+project: savantenvs/vtm
+target: vtm-dtvt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtm-dtvt/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/vtm-dtvt -r test @@
+    timeout: 10

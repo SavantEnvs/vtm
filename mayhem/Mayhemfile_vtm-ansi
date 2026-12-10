@@ -1,0 +1,9 @@
+project: savantenvs/vtm
+target: vtm-ansi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtm-ansi/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/fuzz_ansi
+    libfuzzer: true
+    timeout: 5

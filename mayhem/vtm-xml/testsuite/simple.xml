@@ -1,0 +1,6 @@
+<config>
+  <term>
+    <scrollback size=40000 growstep=0/>
+    <color fgc="whitelt" bgc="#101010"/>
+  </term>
+</config>

@@ -1,0 +1,9 @@
+project: savantenvs/vtm
+target: vtm-xml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtm-xml/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/fuzz_xml
+    libfuzzer: true
+    timeout: 5
